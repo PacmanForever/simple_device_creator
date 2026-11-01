@@ -228,7 +228,7 @@ async def async_setup_entry(hass: HomeAssistant, entry: ConfigEntry) -> bool:
         registry_device = device_reg.async_get(event.data["device_id"])
         if not registry_device:
             return
-        if entry.entry_id not in registry_device.config_entries:
+        if registry_device.config_entry_id != entry.entry_id:
             return
         if not registry_device.name_by_user:
             return

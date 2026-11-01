@@ -67,7 +67,7 @@ async def test_device_rename_sync_listener_updates_only_matching_device():
     device_entry = MagicMock()
     device_entry.id = "reg_device_id"
     device_entry.identifiers = {(DOMAIN, "device_456")}
-    device_entry.config_entries = {"test_entry"}
+    device_entry.config_entry_id = "test_entry"
     device_entry.name_by_user = "Renamed Device"
 
     device_reg.async_get.return_value = device_entry
@@ -95,7 +95,7 @@ async def test_device_rename_listener_ignores_irrelevant_events():
     )
 
     unrelated_device = MagicMock()
-    unrelated_device.config_entries = {"another_entry"}
+    unrelated_device.config_entry_id = "another_entry"
     unrelated_device.name_by_user = "Other Name"
     device_reg.async_get.return_value = unrelated_device
     listener_callback(
@@ -114,7 +114,7 @@ async def test_device_rename_listener_ignores_missing_internal_identifier():
     device_entry = MagicMock()
     device_entry.id = "reg_device_id"
     device_entry.identifiers = {("other_domain", "device_123")}
-    device_entry.config_entries = {"test_entry"}
+    device_entry.config_entry_id = "test_entry"
     device_entry.name_by_user = "New Name"
 
     device_reg.async_get.return_value = device_entry
@@ -135,7 +135,7 @@ async def test_device_rename_listener_ignores_updates_without_name_by_user():
     device_entry = MagicMock()
     device_entry.id = "reg_device_id"
     device_entry.identifiers = {(DOMAIN, "device_456")}
-    device_entry.config_entries = {"test_entry"}
+    device_entry.config_entry_id = "test_entry"
     device_entry.name_by_user = None
 
     device_reg.async_get.return_value = device_entry
