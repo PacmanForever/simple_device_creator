@@ -80,17 +80,13 @@ The intended model is:
 
 ## Installation
 
-### HACS (Recommended)
+### Marketplace (formerly HACS)
 
-1. Open HACS in your Home Assistant instance
-2. Go to Integrations
-3. Search for "Simple Device Creator" and install
+1. In Home Assistant 2026.11 or newer, go to **Settings** > **Marketplace**.
+2. Search for **Simple Device Creator** and select **Install**.
+3. Complete the setup flow that opens. If you close it, go to **Settings** > **Devices & services** > **Add integration** and search for **Simple Device Creator**.
 
-If "Simple Device Creator" is not listed in HACS, install it as a custom repository:
-
-1. In HACS Integrations, click the three dots in the top right corner and select "Custom repositories"
-2. Add this repository URL: `https://github.com/PacmanForever/simple_device_creator`, select "Integration" as the category, and add it
-3. Search for "Simple Device Creator" and install
+On Home Assistant 2026.10 and older, search for **Simple Device Creator** in HACS.
 
 ### Manual Installation
 
