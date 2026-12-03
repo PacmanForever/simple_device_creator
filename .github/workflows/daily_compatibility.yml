@@ -37,7 +37,9 @@ jobs:
         with:
           python-version: "3.14"
       - run: pip install pytest pytest-asyncio
-      - run: pip install --upgrade homeassistant pytest-homeassistant-custom-component
+      - run: |
+          pip install --upgrade pytest-homeassistant-custom-component
+          pip install --upgrade homeassistant
       - name: Capture tested Home Assistant version
         id: home_assistant_version
         run: echo "version=$(python -c 'from importlib.metadata import version; print(version("homeassistant"))')" >> "$GITHUB_OUTPUT"
