@@ -35,11 +35,9 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
-          python-version: "3.14"
+          python-version: "3.13"
       - run: pip install pytest pytest-asyncio
-      - run: |
-          pip install --upgrade pytest-homeassistant-custom-component
-          pip install --upgrade homeassistant
+      - run: pip install --upgrade homeassistant pytest-homeassistant-custom-component
       - name: Capture tested Home Assistant version
         id: home_assistant_version
         run: echo "version=$(python -c 'from importlib.metadata import version; print(version("homeassistant"))')" >> "$GITHUB_OUTPUT"
