@@ -1,15 +1,15 @@
 # Simple Device Creator
 
-[![hacs](https://img.shields.io/badge/HACS-Custom-orange.svg)](https://github.com/hacs/integration)
-[![Version](https://img.shields.io/github/v/release/PacmanForever/simple_device_creator?label=version)](https://github.com/PacmanForever/simple_device_creator/releases)
+[![HACS](https://img.shields.io/badge/HACS-Custom-orange.svg)](https://github.com/hacs/integration)
+[![Version](https://img.shields.io/github/v/release/PacmanForever/simple_device_creator?label=Version)](https://github.com/PacmanForever/simple_device_creator/releases)
 [![License](https://img.shields.io/badge/License-GPLv3-blue.svg)](LICENSE)
-![Coverage](https://img.shields.io/badge/coverage-95%25-brightgreen)
+![Coverage](https://img.shields.io/badge/Coverage-95%25-brightgreen)
 [![Unit Tests](https://github.com/PacmanForever/simple_device_creator/actions/workflows/tests_unit.yml/badge.svg)](https://github.com/PacmanForever/simple_device_creator/actions/workflows/tests_unit.yml)
 [![Component Tests](https://github.com/PacmanForever/simple_device_creator/actions/workflows/tests_component.yml/badge.svg)](https://github.com/PacmanForever/simple_device_creator/actions/workflows/tests_component.yml)
-[![Validate HACS](https://github.com/PacmanForever/simple_device_creator/actions/workflows/validate_hacs.yml/badge.svg)](https://github.com/PacmanForever/simple_device_creator/actions/workflows/validate_hacs.yml)
-[![Validate Hassfest](https://github.com/PacmanForever/simple_device_creator/actions/workflows/validate_hassfest.yml/badge.svg)](https://github.com/PacmanForever/simple_device_creator/actions/workflows/validate_hassfest.yml)
-[![Home Assistant tested](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FPacmanForever%2Fsimple_device_creator%2Fmaster%2Fdocs%2Fhome_assistant_compatibility.json&query=%24.tested_version&suffix=%20tested&label=home%20assistant&color=blue)](https://github.com/PacmanForever/simple_device_creator/actions/workflows/daily_compatibility.yml)
-[![Daily HA compatibility](https://github.com/PacmanForever/simple_device_creator/actions/workflows/daily_compatibility.yml/badge.svg?branch=master)](https://github.com/PacmanForever/simple_device_creator/actions/workflows/daily_compatibility.yml)
+[![HACS Validation](https://img.shields.io/github/actions/workflow/status/PacmanForever/simple_device_creator/validate_hacs.yml?branch=master&label=HACS%20Validation)](https://github.com/PacmanForever/simple_device_creator/actions/workflows/validate_hacs.yml)
+[![Hassfest Validation](https://img.shields.io/github/actions/workflow/status/PacmanForever/simple_device_creator/validate_hassfest.yml?branch=master&label=Hassfest%20Validation)](https://github.com/PacmanForever/simple_device_creator/actions/workflows/validate_hassfest.yml)
+[![Home Assistant](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FPacmanForever%2Fsimple_device_creator%2Fmaster%2Fdocs%2Fhome_assistant_compatibility.json&query=%24.tested_version&suffix=%20tested&label=Home%20Assistant&color=blue)](https://github.com/PacmanForever/simple_device_creator/actions/workflows/daily_compatibility.yml)
+[![Daily Home Assistant Compatibility](https://img.shields.io/github/actions/workflow/status/PacmanForever/simple_device_creator/daily_compatibility.yml?branch=master&label=Daily%20Home%20Assistant%20Compatibility)](https://github.com/PacmanForever/simple_device_creator/actions/workflows/daily_compatibility.yml)
 
 
 A Home Assistant integration that allows users to create virtual device hubs without entities.
