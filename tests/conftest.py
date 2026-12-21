@@ -1,6 +1,15 @@
 """Test configuration and fixtures."""
+
+import habluetooth.util as habluetooth_util
 import pytest
 from unittest.mock import MagicMock
+
+
+if not hasattr(habluetooth_util, "recover_adapter"):
+    def _recover_adapter(*_args, **_kwargs):
+        raise RuntimeError("Unexpected call to the removed recover_adapter API")
+
+    habluetooth_util.recover_adapter = _recover_adapter
 
 
 @pytest.fixture(autouse=True)
